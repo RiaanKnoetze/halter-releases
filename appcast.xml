@@ -3,31 +3,13 @@
   <channel>
     <title>Halter</title>
     <item>
-      <title>Halter 1.2</title>
-      <pubDate>Wed, 09 Dec 2026 15:21:37 -0000</pubDate>
-      <sparkle:version>3</sparkle:version>
-      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Test update from a disk image, please ignore.]]></description>
-      <enclosure url="https://github.com/RiaanKnoetze/halter-releases/releases/download/v1.2/Halter-1.2.dmg" length="24760256" type="application/octet-stream" sparkle:edSignature="IaMfE5y4UrvbSNDD3gRDg6345UqUMfRUlN6IdCSQlAk0bcPDSQfDlnaKwqWJIQWdccBgrreFmjV55Eg5agKYCw=="/>
-    </item>
-    <item>
       <title>Halter 1.1</title>
-      <pubDate>Wed, 09 Dec 2026 15:15:56 -0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 15:22:43 -0000</pubDate>
       <sparkle:version>2</sparkle:version>
       <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[Now speaks French, German and Spanish, following your Mac&#x27;s language. Shorter buttons and new jokes.]]></description>
-      <enclosure url="https://github.com/RiaanKnoetze/halter-releases/releases/download/v1.1/Halter-1.1.zip" length="24052755" type="application/octet-stream" sparkle:edSignature="CLlZ6oyRt/xqu4jw88OSxR8MRS/3yq4iEV8gSzdXdH06Jxy+ZfVxKUItdcghdsiWE5GNhumnqnQAmdmRf4etCA=="/>
-    </item>
-    <item>
-      <title>Halter 1.0</title>
-      <pubDate>Wed, 09 Dec 2026 11:49:05 -0000</pubDate>
-      <sparkle:version>1</sparkle:version>
-      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[First version with automatic updates.]]></description>
-      <enclosure url="https://github.com/RiaanKnoetze/halter-releases/releases/download/v1.0/Halter-1.0.zip" length="23860159" type="application/octet-stream" sparkle:edSignature="CA1ykNVyc6JnPsa7+XhmSkMbhXJYPyiX2+KmOApAmJyajbQGN2i4Jj5z3gW9QMuRQeJz+khILvhQzVo8YEa8Bg=="/>
+      <enclosure url="https://github.com/RiaanKnoetze/halter-releases/releases/download/v1.1/Halter-1.1.dmg" length="24760256" type="application/octet-stream" sparkle:edSignature="DXgwuqo/b8TEA+OpghzQueMKQW0+6r65m/DQXxw3phkmt3xWDnUM7Zge5i8BFz45CH801XF8va3wZh3jTAh9Bg=="/>
     </item>
   </channel>
 </rss>
