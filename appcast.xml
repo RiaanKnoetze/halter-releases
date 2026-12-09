@@ -3,15 +3,6 @@
   <channel>
     <title>Halter</title>
     <item>
-      <title>Halter 1.1</title>
-      <pubDate>Wed, 09 Dec 2026 13:46:18 -0000</pubDate>
-      <sparkle:version>2</sparkle:version>
-      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Test update, please ignore.]]></description>
-      <enclosure url="https://github.com/RiaanKnoetze/halter-releases/releases/download/v1.1/Halter-1.1.zip" length="23860161" type="application/octet-stream" sparkle:edSignature="xfsD9ye1kzljLirUtWJM3140kDJbgvH14eXIY0zBe4OBBEECYeY5gDBStzX9TFxvX3g3nGrxIO5aX++dok9XDg=="/>
-    </item>
-    <item>
       <title>Halter 1.0</title>
       <pubDate>Wed, 09 Dec 2026 11:49:05 -0000</pubDate>
       <sparkle:version>1</sparkle:version>
