@@ -3,6 +3,15 @@
   <channel>
     <title>Halter</title>
     <item>
+      <title>Halter 1.3</title>
+      <pubDate>Thu, 10 Dec 2026 17:35:17 -0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Drag fenceposts to adjust a new area before you move the herd. Box is now the default shape.]]></description>
+      <enclosure url="https://github.com/RiaanKnoetze/halter-releases/releases/download/v1.3/Halter-1.3.dmg" length="24816783" type="application/octet-stream" sparkle:edSignature="6hJWmQqajbqYbIkcvVrb/FuQD02O2nu6XBFwrSFDMdExu17r6t/0CvYIS2JyArI6g4O9HWcPA8zdWvHN5VwXAQ=="/>
+    </item>
+    <item>
       <title>Halter 1.2</title>
       <pubDate>Wed, 09 Dec 2026 17:01:30 -0000</pubDate>
       <sparkle:version>4</sparkle:version>
