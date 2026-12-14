@@ -3,6 +3,15 @@
   <channel>
     <title>Halter</title>
     <item>
+      <title>Halter 1.5</title>
+      <pubDate>Mon, 14 Dec 2026 22:42:33 -0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[New weather: snow, fog and wind. Snow lies on the farm and cows shiver; fog makes cows slip past the fence; wind bends the trees. Wild animals hide from rain and snow. Richer art for the sheds, props, bridges and vehicles, popping balloons and a swinging bell. The game now opens full screen, with an Exit button.]]></description>
+      <enclosure url="https://github.com/RiaanKnoetze/halter-releases/releases/download/v1.5/Halter-1.5.dmg" length="25065702" type="application/octet-stream" sparkle:edSignature="s3YFdT/qu2NFnXT3VsctVv+b66Qd4YArN7k6hkt0Vy6wMmRWf8LtA9qBawcDwozhgNioRNszOLcbI4AasFlkBg=="/>
+    </item>
+    <item>
       <title>Halter 1.4</title>
       <pubDate>Mon, 14 Dec 2026 21:23:55 -0000</pubDate>
       <sparkle:version>6</sparkle:version>
