@@ -3,6 +3,15 @@
   <channel>
     <title>Halter</title>
     <item>
+      <title>Halter 1.6</title>
+      <pubDate>Tue, 15 Dec 2026 15:36:03 -0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[A much longer game, up to level 15. Ten new farm upgrades, from a weather station to a robotic milker; you place and move several of them yourself. Three new blocks of land in the south. A farm noticeboard with a diary, achievements, milk contracts, planned moves and sale yards. Three new breeds, breeding traits, a farmhand who does the job you choose, hail and drought, and the A&amp;P show. Each level now asks for a list of things before you move up. Grass grows better again in wind, fog and snow, and lightning can no longer strand a poor farm.]]></description>
+      <enclosure url="https://github.com/RiaanKnoetze/halter-releases/releases/download/v1.6/Halter-1.6.dmg" length="25933756" type="application/octet-stream" sparkle:edSignature="s22n3yc3ULcpMNrRjH/cpd68zw9h/DIXMwSW6zmKsm7DE1gvIWHB7uC9ZUiurI1eZRpXmKRZJ2NqqbuqrWeUDQ=="/>
+    </item>
+    <item>
       <title>Halter 1.5</title>
       <pubDate>Mon, 14 Dec 2026 22:42:33 -0000</pubDate>
       <sparkle:version>7</sparkle:version>
