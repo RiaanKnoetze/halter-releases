@@ -3,6 +3,15 @@
   <channel>
     <title>Halter</title>
     <item>
+      <title>Halter 1.7</title>
+      <pubDate>Tue, 15 Dec 2026 17:42:17 -0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Kennels: have up to three farm dogs, each with their own name, coat and home. You choose where each kennel goes and can move it later. Dogs see to the strays nearest home first, and now hurry the herd along on the walk back to its grass.]]></description>
+      <enclosure url="https://github.com/RiaanKnoetze/halter-releases/releases/download/v1.7/Halter-1.7.dmg" length="25971068" type="application/octet-stream" sparkle:edSignature="j5IBN+iNG5kKgTDpEQzUSKFZ/tYu8xOOopKeczEYo7B+t9p04PGqiWnH1PUFKxZboVXBtKhUIdHrHEeAI30/AA=="/>
+    </item>
+    <item>
       <title>Halter 1.6</title>
       <pubDate>Tue, 15 Dec 2026 15:36:03 -0000</pubDate>
       <sparkle:version>8</sparkle:version>
